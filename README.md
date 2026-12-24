@@ -80,7 +80,7 @@ Welcome to the official portfolio repository of **Ajmin Fayaz**, a problem-solvi
 * **Progress Tracking:** A step counter (e.g., 12 / 13) shows users where they are and how much is left.
 * **Saved Recipes:** Users can save favourite dishes and find them again as cards, ready to cook another time.
 
-*Prototype link: coming soon*
+[Explore Prototype](https://www.figma.com/proto/AvrB25AwNM2DgF51xXj5Ah/Untitled?node-id=5-3&p=f&t=79QUf6PBYzarGYk2-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=58%3A60)
 
 ---
 
